@@ -10,7 +10,7 @@ const Counter = () => {
 
   return (
     <section className="counter">
-      <h2>Counter</h2>
+      <h2>Counter.</h2>
       <div
         className="container"
         onPointerOver={() => setBackground("lightblue")}
