@@ -1,7 +1,13 @@
-import React from "react";
-
 const Contact = () => {
-  return <div>Contact Page</div>;
+  return (
+    <main className="simple-page">
+      <h1>Contact</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at
+        tincidunt augue. Curabitur vitae orci vel erat volutpat malesuada.
+      </p>
+    </main>
+  );
 };
 
 export default Contact;

@@ -5,25 +5,29 @@ import Contact from "./Pages/Contact";
 import Navbar from "./components/Navbar";
 import Blog, { Blog1, Blog2, Blog3 } from "./Pages/Blog";
 import Product from "./Pages/product";
+import Container from "./memo/Container";
+import Forms from "./forms/Forms";
 
 const App = () => {
   return (
     <>
       <Navbar />
-
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/contact" element={<Contact />} />
-        <Route path="/blog" element={<Blog />}>
-          <Route index element={<Blog1 />} />
-          <Route path="blog2" element={<Blog2 />} />
-          <Route path="blog3" element={<Blog3 />} />
-        </Route>
-        <Route path="/product/:id" element={<Product />} />
-
-        <Route path="*" element={<h2>Page not found</h2>} />
-      </Routes>
+      <div className="page-content">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/blog" element={<Blog />}>
+            <Route index element={<Blog1 />} />
+            <Route path="blog2" element={<Blog2 />} />
+            <Route path="blog3" element={<Blog3 />} />
+          </Route>
+          <Route path="/product/:id" element={<Product />} />
+          <Route path="/memo" element={<Container />} />
+          <Route path="/forms" element={<Forms />} />
+          <Route path="*" element={<h2>Page not found</h2>} />
+        </Routes>
+      </div>
     </>
   );
 };

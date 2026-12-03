@@ -1,68 +1,46 @@
-import React from "react";
-import { Outlet } from "react-router-dom";
+import { NavLink, Outlet } from "react-router-dom";
 
 const Blog = () => {
   return (
-    <div>
-      <h1>Main Blog page</h1>
-      <article>
-        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe mollitia
-        eligendi soluta? Tempore culpa consequatur molestiae corporis soluta
-        voluptatem est aperiam, non praesentium nam ratione corrupti
-        perferendis, minima, odio dolores.
+    <main className="simple-page blog-page">
+      <h1>Blog</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec
+        malesuada, sapien at tincidunt consequat, neque augue tincidunt erat.
+      </p>
+      <nav className="blog-navigation" aria-label="Blog topics">
+        <NavLink to="/blog" end>
+          Blog 1
+        </NavLink>
+        <NavLink to="/blog/blog2">Blog 2</NavLink>
+        <NavLink to="/blog/blog3">Blog 3</NavLink>
+      </nav>
+      <article className="blog-entry">
+        <Outlet />
       </article>
-      <hr />
-      <a href="/blog/">Blog 1</a>&nbsp;
-      <a href="/blog/blog2">Blog 2</a>&nbsp;
-      <a href="/blog/blog3">Blog 3</a>
-      <hr />
-      <Outlet />
-    </div>
+    </main>
   );
 };
 
-export const Blog1 = () => {
-  return (
-    <div>
-      <h3>Blog 1 page</h3>
+export const Blog1 = () => (
+  <>
+    <h2>Blog 1</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  </>
+);
 
-      <article>
-        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum sed
-        quam, esse expedita consequatur laborum! Facere asperiores, beatae
-        quaerat saepe nemo deserunt, aliquam repellendus, natus iure aspernatur
-        fuga debitis hic?
-      </article>
-    </div>
-  );
-};
+export const Blog2 = () => (
+  <>
+    <h2>Blog 2</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  </>
+);
 
-export const Blog2 = () => {
-  return (
-    <div>
-      <h3>Blog 2 page</h3>
-
-      <article>
-        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum sed
-        quam, esse expedita consequatur laborum! Facere asperiores, beatae
-        quaerat saepe nemo deserunt, aliquam repellendus, natus iure aspernatur
-        fuga debitis hic?
-      </article>
-    </div>
-  );
-};
-export const Blog3 = () => {
-  return (
-    <div>
-      <h3>Blog 3 page</h3>
-
-      <article>
-        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum sed
-        quam, esse expedita consequatur laborum! Facere asperiores, beatae
-        quaerat saepe nemo deserunt, aliquam repellendus, natus iure aspernatur
-        fuga debitis hic?
-      </article>
-    </div>
-  );
-};
+export const Blog3 = () => (
+  <>
+    <h2>Blog 3</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  </>
+);
 
 export default Blog;

@@ -18,7 +18,9 @@ const HobbiesList = () => {
             <i>This is a list of what you enjoy to do.</i>
           </span>
         </div>
-        <Button text="➕ Add" />
+        <Button>
+          <i className="fa-solid fa-plus"></i> Add
+        </Button>
       </div>
       <ol>
         {Hobbies.map((item, idx) => (

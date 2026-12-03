@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import DropDown from "./DropDown";
 
 const Form = () => {
   const [data, setData] = useState({
@@ -27,13 +26,14 @@ const Form = () => {
     }));
   }
 
-  function submit() {
+  function submit(event) {
+    event.preventDefault();
     console.log(data);
   }
 
   return (
     <section className="form">
-      <form className="console-form">
+      <form className="console-form" onSubmit={submit}>
         <h2>Reach out to us!</h2>
         <label htmlFor="name">
           <span>Full names</span>
@@ -64,9 +64,7 @@ const Form = () => {
           ></textarea>
         </label>
 
-        <button type="submit" onClick={submit}>
-          Submit
-        </button>
+        <button type="submit">Submit</button>
       </form>
     </section>
   );

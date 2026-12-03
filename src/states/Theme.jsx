@@ -1,18 +1,23 @@
-import React, { useState } from "react";
-import Button from "../components/Button";
+import React, { useEffect, useState } from "react";
 
 const Theme = () => {
-  const [darkMode, setDarkMode] = useState(true); // [variable, function]
+  // Reba niba hari amahitamo yabitswe mbere, bitabaye ibyo itangire iri kuri true
+  const [darkMode, setDarkMode] = useState(() => {
+    const savedTheme = localStorage.getItem("darkMode");
+    return savedTheme !== null ? JSON.parse(savedTheme) : true;
+  });
 
-  function togglestate() {
-    setDarkMode(!darkMode); /// false => true, true => false by use of ! (not)
+  function toggleState() {
+    setDarkMode((prevMode) => !prevMode);
   }
 
-  // using arrow function
-  //
-  //   const togglestate = () => {
-  //     setDarkMode(!darkMode);
-  //   }
+  useEffect(() => {
+    const root = document.documentElement;
+    if (root) {
+      root.classList.toggle("dark", darkMode);
+    }
+    localStorage.setItem("darkMode", JSON.stringify(darkMode));
+  }, [darkMode]);
 
   return (
     <div className="Theme">
@@ -29,7 +34,12 @@ const Theme = () => {
           <span>Dark mode</span>
           <div className="flex-items-center">
             {darkMode ? "ON" : "OFF"}&nbsp;
-            <button className="toggle" onClick={togglestate}>
+            <button
+              type="button"
+              aria-label="Toggle Dark Mode"
+              className="toggle"
+              onClick={toggleState}
+            >
               <div
                 className="thumb"
                 style={{

@@ -1,29 +1,31 @@
-import React from "react";
+import { NavLink } from "react-router-dom";
 
 const Navbar = () => {
-  // const
   return (
-    <nav>
-      <h1>Socket.</h1>
-      <ul>
+    <nav className="site-nav">
+      <NavLink className="site-brand" to="/">
+        React Lab
+      </NavLink>
+      <ul className="nav-links">
         <li>
-          <a href="/">Home</a>
+          <NavLink to="/">Home</NavLink>
         </li>
         <li>
-          <a href="/About">About</a>
+          <NavLink to="/about">About</NavLink>
         </li>
         <li>
-          <a href="/blog">Blog</a>
+          <NavLink to="/blog">Blog</NavLink>
         </li>
         <li>
-          <a href="/Contact">Contact</a>
+          <NavLink to="/contact">Contact</NavLink>
+        </li>
+        <li>
+          <NavLink to="/memo">Memo</NavLink>
+        </li>
+        <li>
+          <NavLink to="/forms">Forms</NavLink>
         </li>
       </ul>
-      {/* <button>
-        <i className="fa-solid fa-moon"></i>
-        {}
-        <i className="fa-solid fa-sun"></i>
-      </button> */}
     </nav>
   );
 };

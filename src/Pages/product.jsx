@@ -1,13 +1,15 @@
-import React from "react";
 import { useParams } from "react-router-dom";
 
 const Product = () => {
   const { id } = useParams();
+
   return (
-    <div>
-      <h3>Product page </h3>
-      <h1>{id}</h1>
-    </div>
+    <main className="simple-page">
+      <h1>Product details</h1>
+      <p>
+        The product ID from this page's URL is <strong>{id}</strong>.
+      </p>
+    </main>
   );
 };
 
