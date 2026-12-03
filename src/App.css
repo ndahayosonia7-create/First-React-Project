@@ -49,7 +49,7 @@ a {
 .flex {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  justify-content: stretch;
   gap: 0.75rem;
 }
 
@@ -145,7 +145,7 @@ a {
   max-width: 650px;
   margin: 0 0 0.8rem;
   color: inherit;
-  font-size: clamp(2rem, 6vw, 3.4rem);
+  font-size: 6v;
   line-height: 1.1;
 }
 
@@ -181,13 +181,39 @@ a {
   font-size: 0.92rem;
 }
 
-.home-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  align-items: stretch;
+.Hobbies {
+  flex-grow: 1;
+  flex-shrink: 0;
+  width: 300px;
 }
-
+.Theme {
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.Hobbies,
+.Theme {
+  padding: 10px 20px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 20px grey;
+}
+.Hobbies h3,
+.Theme h3 {
+  margin-bottom: 0;
+}
+.Hobbies ol,
+.Theme ol {
+  padding-inline-start: 0px;
+}
+.Hobbies ol li,
+.Theme ol li {
+  background-color: aquamarine;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: black;
+  margin-bottom: 4px;
+  list-style-position: inside;
+}
+/* 
 .Hobbies,
 .Theme,
 .demo-card,
@@ -231,6 +257,7 @@ a {
   justify-content: space-between;
   list-style: none;
 }
+*/
 
 .profile-card {
   width: auto;
@@ -251,7 +278,6 @@ a {
   margin: 0.4rem 0;
   overflow-wrap: anywhere;
 }
-
 
 .profile-card {
   display: flex;
@@ -300,7 +326,6 @@ a {
   border-radius: 50%;
   background: blue;
 }
-
 .highlight {
   margin: 0.7rem 0;
   padding: 0.4rem 0.75rem;
@@ -498,7 +523,7 @@ label.flex {
 .page-heading h1 {
   margin: 0.15rem 0 0.4rem;
   color: #153b4a;
-  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-size: 4rem;
 }
 
 .page-heading > p:last-child {
@@ -518,7 +543,7 @@ label.flex {
 .simple-page h1 {
   margin: 0.2rem 0 0.8rem;
   color: #153b4a;
-  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-size: 4rem;
 }
 
 .simple-page p {
@@ -708,7 +733,7 @@ label.flex {
   display: block;
   margin-top: 1.25rem;
   color: #08217c;
-  font-size: clamp(2rem, 6vw, 3rem);
+  font-size: 6v;
   font-weight: 750;
   font-variant-numeric: tabular-nums;
 }
@@ -807,10 +832,6 @@ label.flex {
 }
 
 @media (max-width: 800px) {
-  .home-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .registration-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -837,7 +858,6 @@ label.flex {
     width: calc(100% - 28px);
   }
 
-  .home-grid,
   .forms,
   .memo-grid,
   .registration-grid {

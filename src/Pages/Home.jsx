@@ -12,7 +12,7 @@ const Home = () => {
     <main>
       <Welcome />
       <TodayDate />
-      <section className="home-grid">
+      <section className="flex ">
         <HobbiesList />
         <Profile name="Sonia" age={43} email="ndahayosonia7@gmail.com" />
         <Theme />

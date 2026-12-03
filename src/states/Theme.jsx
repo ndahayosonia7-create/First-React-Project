@@ -30,7 +30,7 @@ const Theme = () => {
         </div>
       </div>
       <ol>
-        <li>
+        <li className="flex-between">
           <span>Dark mode</span>
           <div className="flex-items-center">
             {darkMode ? "ON" : "OFF"}&nbsp;
