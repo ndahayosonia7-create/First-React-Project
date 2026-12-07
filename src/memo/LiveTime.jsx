@@ -3,6 +3,7 @@ import { memo, useEffect, useState } from "react";
 const StaticClockInfo = memo(function StaticClockInfo() {
   return (
     <div>
+      <p className="exercise-number">Question 25</p>
       <h2>Live time</h2>
       <p>This clock updates every second. This description stays unchanged.</p>
     </div>

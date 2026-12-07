@@ -13,16 +13,19 @@ const Container = () => {
       </header>
       <div className="memo-grid">
         <section className="demo-card">
+          <p className="exercise-number">Question 21</p>
           <h2>Memoized child</h2>
           <Child />
         </section>
         <section className="demo-card">
+          <p className="exercise-number">Question 22</p>
           <h2>Counter and list</h2>
           <CounterList />
         </section>
         <HeavyCalculation />
         <LiveTime />
         <section className="demo-card">
+          <p className="exercise-number">Question 24</p>
           <h2>Memoized to-do list</h2>
           <ToDoList />
         </section>

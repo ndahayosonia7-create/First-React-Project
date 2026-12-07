@@ -16,6 +16,7 @@ const CheckboxForm = () => {
 
   return (
     <section className="demo-card">
+      <p className="exercise-number">Question 15</p>
       <h2>Choose your interests</h2>
 
       <form onSubmit={(event) => event.preventDefault()}>

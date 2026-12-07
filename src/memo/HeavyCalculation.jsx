@@ -21,6 +21,7 @@ const HeavyCalculation = () => {
 
   return (
     <section className="demo-card">
+      <p className="exercise-number">Question 23</p>
       <h2>Heavy calculation</h2>
       <p>
         The result component only recalculates when its limit changes. Click the

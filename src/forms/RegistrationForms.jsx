@@ -19,6 +19,7 @@ const RegistrationForms = () => {
 
       <div className="registration-grid">
         <form onSubmit={(event) => submitForm(event, "Lecturer")}>
+          <p className="exercise-number">Question 26</p>
           <h3>Lecturer</h3>
           <label>
             Name
@@ -47,6 +48,7 @@ const RegistrationForms = () => {
         </form>
 
         <form onSubmit={(event) => submitForm(event, "Student")}>
+          <p className="exercise-number">Question 27</p>
           <h3>Student</h3>
           <label>
             First name
@@ -78,6 +80,7 @@ const RegistrationForms = () => {
         </form>
 
         <form onSubmit={(event) => submitForm(event, "Driver")}>
+          <p className="exercise-number">Question 28</p>
           <h3>Driver</h3>
           <label>
             Name
@@ -113,6 +116,7 @@ const RegistrationForms = () => {
         </form>
 
         <form onSubmit={(event) => submitForm(event, "Book")}>
+          <p className="exercise-number">Question 29</p>
           <h3>Book</h3>
           <label>
             Book title
@@ -141,6 +145,7 @@ const RegistrationForms = () => {
         </form>
 
         <form onSubmit={(event) => submitForm(event, "Module")}>
+          <p className="exercise-number">Question 30</p>
           <h3>Module</h3>
           <label>
             Module name
