@@ -4,7 +4,7 @@ const Navbar = () => {
   return (
     <nav className="site-nav">
       <NavLink className="site-brand" to="/">
-        React Lab
+        React.
         <span className="exercise-number">Question 18</span>
       </NavLink>
       <ul className="nav-links">

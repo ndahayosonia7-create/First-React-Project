@@ -32,7 +32,7 @@ const ToDoList = () => {
               if (e.key === "Enter") addTodolist();
             }}
           />
-          <Button onClick={addTodolist}>clear</Button>
+          <Button onClick={addTodolist}>Add</Button>
         </div>
       </article>
 

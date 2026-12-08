@@ -387,7 +387,7 @@ section.down {
   align-items: center;
   justify-content: center;
   gap: 1rem;
-  /* border-radius: 14px; */
+  border-radius: 14px;
 }
 
 .console-form {
@@ -943,4 +943,7 @@ footer {
   background: #fff;
   border-top: 2px solid grey;
   padding: 1rem 1rem 10rem;
+}
+.dark footer {
+  background: #363636;
 }
