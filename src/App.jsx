@@ -25,9 +25,19 @@ const App = () => {
           <Route path="/product/:id" element={<Product />} />
           <Route path="/memo" element={<Container />} />
           <Route path="/forms" element={<Forms />} />
-          <Route path="*" element={<h2>Page not found</h2>} />
+          <Route
+            path="*"
+            element={
+              <main className="simple-page">
+                <p className="exercise-number">Question 19</p>
+                <h1>Page not found</h1>
+              </main>
+            }
+          />
         </Routes>
       </div>
+
+      <footer>Footer</footer>
     </>
   );
 };

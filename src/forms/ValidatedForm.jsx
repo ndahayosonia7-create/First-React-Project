@@ -28,7 +28,8 @@ const ValidatedForm = () => {
 
   return (
     <div>
-      <h3>Validated Form</h3>
+      <p className="exercise-number">Question 13</p>
+      <h2>Validated Form</h2>
       <form onSubmit={check}>
         <label>
           Email:

@@ -29,11 +29,18 @@ const Form = () => {
   function submit(event) {
     event.preventDefault();
     console.log(data);
+    alert("Data displayed in the console");
+    setData({
+      name: "",
+      email: "",
+      message: "",
+    });
   }
 
   return (
     <section className="form">
       <form className="console-form" onSubmit={submit}>
+        <p className="exercise-number">Question 9</p>
         <h2>Reach out to us!</h2>
         <label htmlFor="name">
           <span>Full names</span>

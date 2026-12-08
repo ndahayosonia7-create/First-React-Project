@@ -10,6 +10,7 @@ const DropDown = () => {
   };
   return (
     <section className="down">
+      <p className="exercise-number">Question 10</p>
       <h2>Choose your prefered navigation method</h2>
       <div id="dropdown-container">
         <div

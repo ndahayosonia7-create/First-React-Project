@@ -8,9 +8,6 @@ import LiveTime from "./LiveTime";
 const Container = () => {
   return (
     <main className="memo-page">
-      <header className="page-heading">
-        <h1>Memoization examples</h1>
-      </header>
       <div className="memo-grid">
         <section className="demo-card">
           <p className="exercise-number">Question 21</p>

@@ -7,6 +7,7 @@ const Profile = ({ name, age, email }) => {
         <i className="fa-solid fa-user"></i>
       </div>
       <div>
+        <p className="exercise-number">Question 4</p>
         <h3>{name ?? "undefined"}</h3>
         <p>{age ?? "null"} years old</p>
         <p>{email ?? null}</p>

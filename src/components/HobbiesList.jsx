@@ -11,6 +11,7 @@ const HobbiesList = () => {
   ];
   return (
     <div className="Hobbies">
+      <p className="exercise-number">Question 2</p>
       <div className="flex-between">
         <div>
           <h3>Hobbies</h3>
@@ -18,9 +19,12 @@ const HobbiesList = () => {
             <i>This is a list of what you enjoy to do.</i>
           </span>
         </div>
-        <Button>
-          <i className="fa-solid fa-plus"></i> Add
-        </Button>
+        <div className="flex-col">
+          <p className="exercise-number">Question 3</p>
+          <Button>
+            <i className="fa-solid fa-plus"></i> Add
+          </Button>
+        </div>
       </div>
       <ol>
         {Hobbies.map((item, idx) => (
@@ -32,7 +36,7 @@ const HobbiesList = () => {
 };
 
 export const HobbyItem = ({ data, idx }) => {
-  return <li key={idx}>{data}</li>;
+  return <li>{data}</li>;
 };
 
 export default HobbiesList;

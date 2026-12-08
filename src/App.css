@@ -21,7 +21,7 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  padding: 0 0 3rem;
+  padding: 0;
   background: #f3f6f9;
   color: #172331;
 }
@@ -51,6 +51,12 @@ a {
   flex-wrap: wrap;
   justify-content: stretch;
   gap: 0.75rem;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
 }
 
 .flex-between {
@@ -88,7 +94,7 @@ a {
   margin: 1.25rem auto 2.5rem;
   padding: 0.8rem 1.25rem;
   border: 1px solid #e1e8ed;
-  border-radius: 16px;
+  /* border-radius: 16px; */
   background: #fff;
   box-shadow: 0 8px 25px rgb(23 35 49 / 5%);
 }
@@ -115,7 +121,7 @@ a {
 .nav-links a {
   display: inline-block;
   padding: 0.55rem 0.75rem;
-  border-radius: 9px;
+  /* border-radius: 9px; */
   color: #536271;
   font-size: 0.92rem;
   text-decoration: none;
@@ -135,7 +141,7 @@ a {
   justify-content: center;
   overflow: hidden;
   padding: clamp(2rem, 6vw, 4.5rem);
-  border-radius: 22px;
+  /* border-radius: 22px; */
   background: linear-gradient(120deg, #122050, #08277c);
   box-shadow: 0 15px 35px rgb(18 63 80 / 16%);
   color: #fff;
@@ -170,7 +176,7 @@ a {
 .welcome li {
   padding: 0.3rem 0.65rem;
   border: 1px solid rgb(255 255 255 / 28%);
-  border-radius: 99px;
+  /* border-radius: 99px; */
   background: rgb(255 255 255 / 12%);
   color: #fff;
 }
@@ -184,16 +190,16 @@ a {
 .Hobbies {
   flex-grow: 1;
   flex-shrink: 0;
-  width: 300px;
+  margin-bottom: 3rem;
 }
+
 .Theme {
   flex-grow: 1;
   flex-shrink: 0;
 }
-.Hobbies,
 .Theme {
   padding: 10px 20px;
-  border-radius: 10px;
+  /* border-radius: 10px; */
   box-shadow: 5px 5px 20px grey;
 }
 .Hobbies h3,
@@ -208,24 +214,24 @@ a {
 .Theme ol li {
   background-color: aquamarine;
   padding: 5px 10px;
-  border-radius: 5px;
+  /* border-radius: 5px; */
   color: black;
   margin-bottom: 4px;
   list-style-position: inside;
 }
-/* 
-.Hobbies,
-.Theme,
 .demo-card,
+.Theme,
 .forms > * {
   min-width: 0;
   padding: 1.35rem;
   border: 1px solid #e1e8ed;
-  border-radius: 16px;
+  /* border-radius: 16px; */
   background: #fff;
   box-shadow: 0 8px 25px rgb(23 35 49 / 4%);
 }
-
+/* 
+.forms > * {
+  
 .Hobbies,
 .Theme {
   width: auto;
@@ -246,30 +252,39 @@ a {
 .Theme ol li {
   margin: 0.45rem 0;
   padding: 0.55rem 0.7rem;
-  border-radius: 8px;
+  border-radius: 8px; 
   background: #edf0f7;
   color: #202b4a;
-}
-
-.Theme ol li {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  list-style: none;
-}
-*/
+  }
+  
+  .Theme ol li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    }
+    */
 
 .profile-card {
   width: auto;
   height: 100%;
   margin: 0;
-  align-items: center;
   gap: 1rem;
-  box-shadow: 0 8px 25px rgb(23 35 49 / 4%);
+  display: flex;
+  padding: 1.35rem;
+  border: 1px solid #e1e8ed;
+  /* border-radius: 16px; */
+  background: #fff;
+  /* box-shadow: 0 8px 25px rgb(23 35 49 / 4%); */
+  gap: 20px;
+  width: 500px;
+  height: auto;
+  /* border-radius: 20px; */
+  padding: 20px;
+  margin: 0 auto;
 }
 
 .profile-card h3 {
-  margin: 0 0 0.6rem;
   font-size: 1.35rem;
   line-height: 1.2;
 }
@@ -279,17 +294,6 @@ a {
   overflow-wrap: anywhere;
 }
 
-.profile-card {
-  display: flex;
-  gap: 20px;
-  width: 500px;
-  height: auto;
-  border-radius: 20px;
-  box-shadow: 0px 0px 20px grey;
-  padding: 20px;
-  margin: 0 auto;
-}
-
 .profile-card h3 {
   font-size: 30px;
   line-height: 0.2rem;
@@ -297,8 +301,9 @@ a {
 .profile {
   background-color: grey;
   padding: 20px 10px;
-  border-radius: 10px;
+  /* border-radius: 10px; */
   aspect-ratio: 1/1;
+  width: 200px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -315,22 +320,31 @@ a {
   padding: 0;
   border: 0;
   border-radius: 12px;
+  border: 1px solid rgb(20, 20, 196);
   background: #b7c8ce;
+}
+.theme-option {
+  margin: 1rem 0;
+  padding: 10px;
+}
+.theme-option:hover {
+  background-color: rgba(128, 128, 128, 0.401);
 }
 
 .thumb {
   position: absolute;
-  top: 0px;
-  width: 20px;
-  height: 20px;
+  top: -1px;
+  width: 22px;
+  height: 22px;
   border-radius: 50%;
+  border: 1px solid white;
   background: blue;
 }
 .highlight {
   margin: 0.7rem 0;
   padding: 0.4rem 0.75rem;
   border: 1px solid #d5deec;
-  border-radius: 8px;
+  /* border-radius: 8px; */
 }
 
 .displaying-list {
@@ -340,7 +354,7 @@ a {
 .button,
 button {
   border: 0;
-  border-radius: 9px;
+  /* border-radius: 9px; */
 }
 
 .button {
@@ -373,7 +387,7 @@ section.down {
   align-items: center;
   justify-content: center;
   gap: 1rem;
-  border-radius: 14px;
+  /* border-radius: 14px; */
 }
 
 .console-form {
@@ -426,7 +440,7 @@ form textarea {
   min-height: 42px;
   padding: 0.6rem 0.7rem;
   border: 1px solid #ccd8de;
-  border-radius: 8px;
+  /* border-radius: 8px; */
   outline: none;
   background: #fff;
   color: #172331;
@@ -472,7 +486,7 @@ label.flex {
   width: 100%;
   padding: 0.6rem 0.7rem;
   border: 1px solid #ccd8de;
-  border-radius: 8px;
+  /* border-radius: 8px; */
 }
 
 #dropdown-container {
@@ -482,7 +496,7 @@ label.flex {
   min-height: 42px;
   align-items: center;
   padding: 0 1rem;
-  border-radius: 9px;
+  /* border-radius: 9px; */
   background: #15264a;
 }
 
@@ -501,7 +515,7 @@ label.flex {
   margin: 0;
   padding: 0;
   border: 1px solid #e1e8ed;
-  border-radius: 9px;
+  /* border-radius: 9px; */
   background: #fff;
   box-shadow: 0 8px 25px rgb(23 35 49 / 10%);
   list-style: none;
@@ -535,7 +549,7 @@ label.flex {
   max-width: 760px;
   padding: clamp(1.5rem, 5vw, 3rem);
   border: 1px solid #e1e8ed;
-  border-radius: 18px;
+  /* border-radius: 18px; */
   background: #fff;
   box-shadow: 0 8px 25px rgb(23 35 49 / 4%);
 }
@@ -560,7 +574,7 @@ label.flex {
 
 .blog-navigation a {
   padding: 0.55rem 0.75rem;
-  border-radius: 8px;
+  /* border-radius: 8px; */
   background: #edf7f5;
   color: #176b60;
   text-decoration: none;
@@ -581,12 +595,43 @@ label.flex {
 }
 
 .exercise-number {
-  margin: 0 0 0.4rem;
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  margin: 0 0 0.6rem;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid #c8e8e1;
+  /* border-radius: 999px; */
+  background: #e7f5f2;
   color: #087c72;
-  font-size: 0.76rem;
+  font-size: 0.78rem;
   font-weight: 750;
   letter-spacing: 0.07em;
+  line-height: 1.2;
   text-transform: uppercase;
+}
+
+.welcome .exercise-number {
+  border-color: rgb(255 255 255 / 35%);
+  background: rgb(255 255 255 / 14%);
+  color: #b7eee2;
+}
+
+.question-one > .exercise-number {
+  margin-bottom: 0.7rem;
+}
+
+.displaying-list .exercise-number {
+  display: flex;
+}
+
+.forms .exercise-number {
+  color: #087c72;
+}
+
+.site-nav .exercise-number {
+  margin: 0;
+  white-space: nowrap;
 }
 
 .forms {
@@ -633,14 +678,14 @@ label.flex {
 .registration-grid form {
   padding: 1rem;
   border: 1px solid #e1e8ed;
-  border-radius: 12px;
+  /* border-radius: 12px; */
   background: #f9fbfc;
 }
 
 .success-message {
   width: fit-content;
   padding: 0.55rem 0.8rem;
-  border-radius: 8px;
+  /* border-radius: 8px; */
   background: #e7f5f2;
   color: #172b6b !important;
 }
@@ -659,7 +704,7 @@ label.flex {
   gap: 0.55rem;
   padding: 0.6rem;
   border: 1px solid #e1e8ed;
-  border-radius: 8px;
+  /* border-radius: 8px; */
   background: #f9fbfc;
 }
 
@@ -670,7 +715,7 @@ label.flex {
 .selected-options {
   margin-top: 1rem;
   padding: 0.75rem 1rem;
-  border-radius: 10px;
+  /* border-radius: 10px; */
   background: #edf7f5;
 }
 
@@ -690,7 +735,7 @@ label.flex {
 
 .selected-options li {
   padding: 0.35rem 0.65rem;
-  border-radius: 99px;
+  /* border-radius: 99px; */
   background: #fff;
 }
 
@@ -728,12 +773,12 @@ label.flex {
   min-height: 42px;
   padding: 0.6rem 0.7rem;
   border: 1px solid #ccd8de;
-  border-radius: 8px;
+  /* border-radius: 8px; */
 }
 
 .calculation-result {
   padding: 0.7rem;
-  border-radius: 8px;
+  /* border-radius: 8px; */
   background: #edf7f5;
   color: #153b4a !important;
 }
@@ -758,7 +803,6 @@ label.flex {
 }
 
 .dark .site-nav,
-.dark .Hobbies,
 .dark .Theme,
 .dark .profile-card,
 .dark .demo-card,
@@ -781,6 +825,18 @@ label.flex {
 
 .dark .site-brand {
   color: #9ce4d8;
+}
+
+.dark .exercise-number {
+  border-color: #3a5b5e;
+  background: #223640;
+  color: #b6e4dc;
+}
+
+.dark .welcome .exercise-number {
+  border-color: rgb(255 255 255 / 35%);
+  background: rgb(255 255 255 / 14%);
+  color: #b7eee2;
 }
 
 .dark .date,
@@ -880,4 +936,11 @@ label.flex {
   .profile-card {
     height: auto;
   }
+}
+
+footer {
+  margin-top: 3rem;
+  background: #fff;
+  border-top: 2px solid grey;
+  padding: 1rem 1rem 10rem;
 }

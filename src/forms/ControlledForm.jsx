@@ -6,7 +6,8 @@ const ControlledForm = () => {
 
   return (
     <div>
-      <h3>Controlled Form</h3>
+      <p className="exercise-number">Question 12</p>
+      <h2>Controlled Form</h2>
       <form>
         <input
           type="text"

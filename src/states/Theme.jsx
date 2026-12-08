@@ -1,10 +1,9 @@
 import React, { useEffect, useState } from "react";
 
 const Theme = () => {
-  // Reba niba hari amahitamo yabitswe mbere, bitabaye ibyo itangire iri kuri true
   const [darkMode, setDarkMode] = useState(() => {
     const savedTheme = localStorage.getItem("darkMode");
-    return savedTheme !== null ? JSON.parse(savedTheme) : true;
+    return savedTheme !== null ? JSON.parse(savedTheme) : false;
   });
 
   function toggleState() {
@@ -21,6 +20,7 @@ const Theme = () => {
 
   return (
     <div className="Theme">
+      <p className="exercise-number">Question 6</p>
       <div className="flex-between">
         <div>
           <h3>Theme</h3>
@@ -29,28 +29,26 @@ const Theme = () => {
           </span>
         </div>
       </div>
-      <ol>
-        <li className="flex-between">
-          <span>Dark mode</span>
-          <div className="flex-items-center">
-            {darkMode ? "ON" : "OFF"}&nbsp;
-            <button
-              type="button"
-              aria-label="Toggle Dark Mode"
-              className="toggle"
-              onClick={toggleState}
-            >
-              <div
-                className="thumb"
-                style={{
-                  left: darkMode ? "auto" : -2,
-                  right: darkMode ? -2 : "auto",
-                }}
-              />
-            </button>
-          </div>
-        </li>
-      </ol>
+      <div className="flex-between theme-option">
+        <span>Dark mode</span>
+        <div className="flex-items-center">
+          {darkMode ? "ON" : "OFF"}&nbsp;
+          <button
+            type="button"
+            aria-label="Toggle Dark Mode"
+            className="toggle"
+            onClick={toggleState}
+          >
+            <div
+              className="thumb"
+              style={{
+                left: darkMode ? "auto" : -2,
+                right: darkMode ? -2 : "auto",
+              }}
+            />
+          </button>
+        </div>
+      </div>
     </div>
   );
 };

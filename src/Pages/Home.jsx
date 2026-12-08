@@ -10,10 +10,13 @@ import TodayDate from "../components/TodayDate";
 const Home = () => {
   return (
     <main>
-      <Welcome />
-      <TodayDate />
-      <section className="flex ">
-        <HobbiesList />
+      <section className="question-one">
+        <p className="exercise-number">Question 1</p>
+        <Welcome />
+        <TodayDate />
+      </section>
+      <HobbiesList />
+      <section className="flex">
         <Profile name="Sonia" age={43} email="ndahayosonia7@gmail.com" />
         <Theme />
       </section>

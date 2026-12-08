@@ -3,6 +3,7 @@ import { NavLink, Outlet } from "react-router-dom";
 const Blog = () => {
   return (
     <main className="simple-page blog-page">
+      <p className="exercise-number">Question 20</p>
       <h1>Blog</h1>
       <p>
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec

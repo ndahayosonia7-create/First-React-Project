@@ -1,6 +1,7 @@
 const About = () => {
   return (
     <main className="simple-page">
+      <p className="exercise-number">Question 16</p>
       <h1>About</h1>
       <p>
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer

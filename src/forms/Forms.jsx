@@ -9,9 +9,6 @@ import RegistrationForms from "./RegistrationForms";
 const Forms = () => {
   return (
     <main className="forms-page">
-      <header className="page-heading">
-        <h1>Forms and registration</h1>
-      </header>
       <div className="forms">
         <Login />
         <ControlledForm />
