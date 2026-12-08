@@ -1,4 +1,5 @@
 import React from "react";
+import Button from "./Button";
 
 const Mapping = ({ list }) => {
   return (
@@ -6,9 +7,9 @@ const Mapping = ({ list }) => {
       <p className="exercise-number">Question 5</p>
       <div className="flex-items-center">
         {list.map((item, idx) => (
-          <span key={idx} className="highlight gaped-list">
+          <Button key={idx} color="blue" bg={idx === 0 ? "#CCA700" : "white"}>
             {item}
-          </span>
+          </Button>
         ))}
       </div>
     </div>

@@ -15,7 +15,9 @@ const ControlledForm = () => {
           value={value}
           onChange={(e) => setValue(e.target.value)}
         />
-        <Button>clear</Button>
+        <Button type="button" onClick={() => setValue("")}>
+          clear
+        </Button>
       </form>
       <p>{value}</p>
     </div>
